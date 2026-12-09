@@ -1,6 +1,6 @@
 # SRX400 node 1 (Hub Profile SRX400-1, ISP 1): configuration in display set form, generic values.
 # Left out: adoption, access and box-local lines, DHCP reservations, secrets (paper section 10); IPv6: paper section 9.
-# Release: Junos OS Evolved 25.4X300-D30.3
+# Release: Junos OS Evolved 25.4X300-D30.4
 # ge-0/0/2 and ge-0/0/5 in WAN-VR; inet.0 keeps only the out-of-band management default (paper sections 3.5, 5.4).
 # Replace before use: <hub-MAC>, <mgmt-gateway>, <NODE1-MGMT-IP>, <region> and the IPv6 /60 2001:db8:2000::/60
 #   (paper sections 9.1 and 10); <cloud>: your Mist cloud; <ROOT-PASSWORD-HASH>: set by you or Mist;
