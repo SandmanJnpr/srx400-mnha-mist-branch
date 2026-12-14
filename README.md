@@ -13,6 +13,8 @@ An SRX400 MNHA branch design under Juniper Mist, on Junos OS Evolved 25.4X300-D3
 
 Values in angle brackets (`<...>`) are placeholders (keep `<*>`: Junos wildcard syntax), and the addresses are examples, node 1's IPv6 /60 included: replace both before use (paper sections 9.1 and 10).
 
+Both SRX400 nodes run Junos OS Evolved 25.4X300-D30.4 (`show version`) before you assign their Hub Profiles.
+
 Import order (paper section 8, step 0):
 1. In the Mist org, create the VPN `OrgOverlay` (hub-and-spoke, one path `HUB-wan`, BFD profile `broadband`), the application `HUB-SITE-NETS` and the six networks MGMT, CORP, GUEST, MEDIA, SECURITY and IOT.
 2. Import `mist/vsrx-hub.json` first, with the name `HUB`.
